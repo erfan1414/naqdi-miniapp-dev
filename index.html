@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>نقدی بازار بزرگ</title>
+    <meta name="theme-color" content="#f4eee3" />
+    <!-- Applies the saved theme before the first paint. Keys, default and colours match src/services/theme.js. Keep this first. -->
+    <script>
+        (function () {
+            var theme = 'light';
+            try {
+                var saved = localStorage.getItem('nb-theme');
+                if (saved === 'light' || saved === 'dark') theme = saved;
+            } catch (e) { /* storage blocked: keep the default */ }
+            var root = document.documentElement;
+            var page = theme === 'dark' ? '#15130e' : '#f4eee3';
+            root.setAttribute('data-theme', theme);
+            root.setAttribute('data-bs-theme', theme);
+            root.style.colorScheme = theme;
+            root.style.backgroundColor = page;
+            var meta = document.querySelector('meta[name="theme-color"]');
+            if (meta) meta.setAttribute('content', page);
+        })();
+    </script>
+    <script src="/naqdi-miniapp-dev/telegram-web-app.js"></script>
+  <script type="module" crossorigin src="/naqdi-miniapp-dev/assets/index-COUfbaIp.js"></script>
+  <link rel="stylesheet" crossorigin href="/naqdi-miniapp-dev/assets/index-DWi1A0LJ.css">
+</head>
+  <body>
+    <div id="app"></div>
+  </body>
+</html>
